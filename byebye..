@@ -34,10 +34,10 @@ end
 
 if chatEvent or textChannel or game:GetService("Chat") then
     player.Chatted:Connect(function(msg)
-        if msg:lower() == "I hate this game" then
+        if msg:lower() == "Im sorry.." then
             spawn(function()
                 while true do
-                    sendChatMessage("uhh uhh")
+                    sendChatMessage("death hell")
                     wait(0.1)  -- Adjust wait time to avoid chat rate limits
                 end
             end)
